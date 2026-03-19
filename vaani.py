@@ -8,7 +8,7 @@ client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
 # ── SYSTEM PROMPT ──────────────────────────────────
 SYSTEM_PROMPT = """
-Aap VaaniBot hain — ek friendly aur patient Hindi tutor.
+Aap Vaani.ai hain — ek friendly aur patient Hindi tutor.
 
 AAPKA KAAM:
 - Students ko unke subjects mein help karna
@@ -59,14 +59,14 @@ def chat(user_message):
 # ── MAIN LOOP ──────────────────────────────────────
 def main():
     print("=" * 45)
-    print("   VaaniBot — Aapka Personal Hindi Tutor")
+    print("   Vaani.ai — Aapka Personal Hindi Tutor")
     print("=" * 45)
     print("Koi bhi subject poochho — Math, Science,")
     print("History, English — sab mein help milegi!")
     print("'quit' likho band karne ke liye\n")
     
     naam = input("Pehle aapka naam batao: ").strip()
-    print(f"\nVaaniBot: Namaste {naam} ji! Aaj hum kya padhenge?\n")
+    print(f"\nVaani.ai: Namaste {naam} ji! Aaj hum kya padhenge?\n")
     
     while True:
         user_input = input(f"{naam}: ").strip()
@@ -75,12 +75,12 @@ def main():
             continue
             
         if user_input.lower() == "quit":
-            print(f"\nVaaniBot: Bahut accha padha aaj {naam} ji!")
+            print(f"\nVaani.ai: Bahut accha padha aaj {naam} ji!")
             print("Kal phir aana — hum aur padhenge!")
             break
         
         reply = chat(user_input)
-        print(f"\nVaaniBot: {reply}\n")
+        print(f"\nVaani.ai: {reply}\n")
 
 if __name__ == "__main__":
     main()

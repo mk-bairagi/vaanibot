@@ -9,7 +9,7 @@ client = genai.Client(api_key=os.getenv("GEMINI_API_KEY"))
 
 def get_system_prompt(naam):
     return f"""
-Aap VaaniBot hain — ek friendly aur patient Hindi tutor.
+Aap Vaani.ai hain — ek friendly aur patient Hindi tutor.
 Is student ka naam {naam} hai — isko naam se bulao.
 
 AAPKA KAAM:
@@ -29,13 +29,13 @@ BEHAVIOR:
 
 # ── PAGE CONFIG ────────────────────────────────────
 st.set_page_config(
-    page_title="VaaniBot — Hindi Tutor",
+    page_title="Vaani.ai — Hindi Tutor",
     page_icon="📚",
     layout="centered"
 )
 
 # ── HEADER ─────────────────────────────────────────
-st.title("📚 VaaniBot")
+st.title("📚 Vaani.ai")
 st.caption("Aapka Personal Hindi AI Tutor")
 st.divider()
 
